@@ -6,6 +6,10 @@ This project uses Microsoft Excel to analyse restaurant data from Bengaluru. The
 
 I cleaned and organised the data, created summary tables and charts, and built an Executive Dashboard to present useful business insights.
 
+## Executive Dashboard
+
+![Bengaluru Restaurant Analysis Dashboard](Executive-dashboard.png)
+
 ## Main Business Question
 
 **Which restaurant types are most common, and how are restaurant ratings related to online ordering and pricing?**
