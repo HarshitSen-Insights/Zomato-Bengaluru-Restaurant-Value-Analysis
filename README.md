@@ -1,4 +1,4 @@
-# Bengaluru Restaurant Value Analysis
+Bengaluru Restaurant Value Analysis
 An Excel portfolio project exploring restaurant formats, customer ratings, online ordering, and price bands in Bengaluru. The workbook brings together source data, pivot-style summaries, charts, and an executive dashboard to turn restaurant listings into practical business observations.
 Executive question
 Which restaurant formats dominate the market, and what do ratings suggest about online ordering and price points?
@@ -26,4 +26,4 @@ Suggested next steps
 1. Compare ordering status within similar cuisines, localities, and price bands.
 2. Review rating distributions and review counts, especially for high-cost bands.
 3. Validate type labels and investigate records with blank type values.
-4. Add a source date or period before making trend claims.  
+4. Add a source date or period before making trend claims.
