@@ -8,7 +8,7 @@ I cleaned and organised the data, created summary tables and charts, and built a
 
 ## Executive Dashboard
 
-![Bengaluru Restaurant Analysis Dashboard](Executive-dashboard.png)
+![Bengaluru Restaurant Analysis Dashboard](Executive-Dashboard.png)
 
 ## Main Business Question
 
