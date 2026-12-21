@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Bengaluru Restaurant Value Analysis
 
 An Excel portfolio project exploring restaurant formats, customer ratings, online ordering, and price bands in Bengaluru. The workbook brings together source data, pivot-style summaries, charts, and an executive dashboard to turn restaurant listings into practical business observations.
@@ -52,7 +51,6 @@ The workbook includes 51,718 raw rows and 51,592 cleaned rows. Analysis uses res
 
 Restaurant-format counts are based on restaurant-name records in the summary. Some records have no restaurant type; the dashboard notes 65 blank-type records. The top-ten percentage is a share of counted restaurant-type records, not the number 935.
 Limitations
->>>>>>> 4d39d15556ea6fcb9817becf7cd22861e576c9e8
 - The findings describe patterns in the available workbook; they are not causal results.
 - Averages can hide variation and may be affected by different listing or review counts.
 - The cost sweet spot is a candidate for further investigation, not a proven value recommendation.
@@ -63,7 +61,6 @@ Limitations
 
 =======
 Suggested next steps
->>>>>>> 4d39d15556ea6fcb9817becf7cd22861e576c9e8
 1. Compare ordering status within similar cuisines, localities, and price bands.
 2. Review rating distributions and review counts, especially for high-cost bands.
 3. Validate type labels and investigate records with blank type values.
