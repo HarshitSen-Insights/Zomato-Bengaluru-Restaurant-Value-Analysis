@@ -10,6 +10,11 @@ I cleaned and organised the data, created summary tables and charts, and built a
 
 ![Bengaluru Restaurant Analysis Dashboard](Executive-Dashboard.png)
 
+## Project Files
+
+- [Download Data Analysis PDF](analysis-sheet.pdf)
+- [Download Excel Workbook](zomato-bengaluru-restaurant-value-analysis.xlsx)
+
 ## Main Business Question
 
 **Which restaurant types are most common, and how are restaurant ratings related to online ordering and pricing?**
